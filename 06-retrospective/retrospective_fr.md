@@ -1,1 +1,15 @@
-﻿
+﻿[🇬🇧 Read in English](retrospective_en.md) | 🇫🇷 Version Française
+
+# Retour d'Expérience : Lab 9
+
+## Ce qui a bien fonctionné
+- **Alignement Métier :** La Cartographie des Capacités Métier a fait passer la conversation de "nous avons besoin d'un pare-feu" à "comment protégeons-nous la capacité de Traitement des Paiements". C'est exactement comme cela qu'un CTO veut penser.
+- **Focus sur l'Agilité :** Le modèle "Déploiement en 48 Heures" prouve que l'architecture de sécurité ne doit pas être un goulot d'étranglement. En définissant des modèles standards pré-approuvés, le métier peut avancer rapidement et en toute sécurité.
+
+## Ce que je ferais différemment
+- **Adhésion des Parties Prenantes :** En réalité, le déploiement d'un modèle Hub and Spoke nécessite un capital politique important. J'aurais ajouté une section sur la "Gestion du Changement" pour aborder comment convaincre les succursales locales d'abandonner leurs équipes IT fantômes.
+- **Outillage :** J'inclurais une section sur la façon d'utiliser les outils d'Architecture d'Entreprise (comme LeanIX ou Ardoq) pour automatiser le mappage des capacités métier aux actifs IT.
+
+## Risques Résiduels
+- L'ARB repose sur l'honnêteté des équipes projet dans leurs Documents de Conception de Solution. Si une équipe cache un détail technique, l'ARB pourrait manquer un risque.
+- Le cadre TOGAF est lourd. L'appliquer à de petits projets agiles peut les ralentir. Le "modèle 48 heures" atténue cela, mais la gouvernance doit rester flexible.
