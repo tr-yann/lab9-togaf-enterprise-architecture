@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](business-capability-map_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](business-capability-map_fr.md) | 🇬🇧 English Version
 
 # Business Capability Map & Security Overlay
 

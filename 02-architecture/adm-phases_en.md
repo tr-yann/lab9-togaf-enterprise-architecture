@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](adm-phases_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](adm-phases_fr.md) | 🇬🇧 English Version
 
 # TOGAF ADM Phases: A Security Perspective
 

@@ -1,4 +1,4 @@
-[🇬🇧 Read in English](business-capability-map_en.md) | 🇫🇷 Version Française
+﻿[🇬🇧 Read in English](business-capability-map_en.md) | 🇫🇷 Version Française
 
 # Cartographie des Capacités Métier & Overlay de Sécurité
 
