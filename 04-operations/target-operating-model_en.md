@@ -22,7 +22,7 @@ To eliminate the "unclear roles" problem identified in the audit:
 | Activity | Central CISO | Local Security Officer | IT Operations |
 | :--- | :--- | :--- | :--- |
 | Define Security Policy | **A** (Accountable) | C (Consulted) | I (Informed) |
-| Implement Security Controls | I | **A** | R (Responsible) |
+| put in place Security Controls | I | **A** | R (Responsible) |
 | Incident Response (Major) | **A** / R | C | R |
 | Approve New SaaS Tool | I | **A** (if within SRA) | R |
 

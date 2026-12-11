@@ -40,3 +40,4 @@ Not all capabilities require the same level of security. We apply the "CIA Triad
 - **Data:** Standard backup.
 - **Monitoring:** Standard endpoint protection (EDR).
 - **Architecture:** Network segmentation.
+

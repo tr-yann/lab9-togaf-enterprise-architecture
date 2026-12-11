@@ -40,3 +40,4 @@ Toutes les capacités ne nécessitent pas le même niveau de sécurité. Nous ap
 - **Données :** Sauvegarde standard.
 - **Surveillance :** Protection standard des terminaux (EDR).
 - **Architecture :** Segmentation du réseau.
+

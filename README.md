@@ -15,7 +15,7 @@ A rapidly growing financial institution has accumulated a complex web of legacy 
 ## Repository Structure
 - `01-context/`: Business problem and scope.
 - `02-architecture/`: TOGAF ADM phases applied to security.
-- `03-implementation/`: Capability map and Security Reference Architecture.
+- `03-put in placeation/`: Capability map and Security Reference Architecture.
 - `04-operations/`: Target Operating Model and operating procedures.
 - `05-governance/`: Architecture Review Board (ARB) charter.
 
@@ -41,8 +41,9 @@ Une institution financière en forte croissance a accumulé un réseau complexe 
 ## Structure du Répertoire
 - `01-context/` : Problème métier et périmètre.
 - `02-architecture/` : Les phases de TOGAF ADM appliquées à la sécurité.
-- `03-implementation/` : Cartographie des capacités et Architecture de Référence de Sécurité.
+- `03-put in placeation/` : Cartographie des capacités et Architecture de Référence de Sécurité.
 - `04-operations/` : Target Operating Model et procédures opérationnelles.
 - `05-governance/` : Charte du Comité d'Architecture (ARB).
 
 </details>
+

@@ -17,3 +17,4 @@ We are not using TOGAF just to draw diagrams. We are using it to create a **repe
 1. **Business Alignment:** Security requirements are mapped directly to business capabilities.
 2. **Agility:** A standardized Security Reference Architecture that allows the business to deploy standard SaaS tools in 48 hours (instead of 3 weeks).
 3. **Governance:** An Architecture Review Board (ARB) that rejects projects that violate the reference architecture.
+

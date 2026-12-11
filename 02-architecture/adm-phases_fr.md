@@ -31,3 +31,4 @@ La méthode de développement d'architecture (ADM) de TOGAF fournit une approche
 ## Phase G & H : Gouvernance de la Mise en Œuvre et Gestion des Changements d'Architecture
 - **Action :** Superviser la construction et surveiller les changements.
 - **Apport Sécurité :** Le Comité d'Architecture (ARB) mène des revues de conformité de sécurité. Tout écart par rapport à la SRA doit être documenté comme une acceptation de risque.
+
