@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](target-operating-model_en.md) | 🇫🇷 Version Française
+﻿[Read in English](target-operating-model_en.md) | Version Française
 
 # Target Operating Model (TOM) pour la Sécurité
 
@@ -27,3 +27,4 @@ Pour éliminer le problème des "rôles peu clairs" identifié lors de l'audit :
 | Approuver un Nouvel Outil SaaS | I | **A** (si dans la SRA) | R |
 
 *(A = Accountable/Responsable final, R = Responsible/Réalise, C = Consulted/Consulté, I = Informed/Informé)*
+

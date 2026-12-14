@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](architecture-board-charter_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](architecture-board-charter_fr.md) | English Version
 
 # Architecture Review Board (ARB) Charter
 
@@ -25,3 +25,4 @@ The ARB has the authority to:
 2. **Review:** The ARB reviews the SDD against the SRA.
 3. **Decision:** The ARB issues a formal decision (Approved, Conditional, or Rejected).
 4. **Exception Handling:** If a project is rejected but the business insists, the risk must be formally accepted by the CISO and documented in the risk register.
+

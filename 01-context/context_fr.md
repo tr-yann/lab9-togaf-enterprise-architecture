@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](context_en.md) | 🇫🇷 Version Française
+﻿[Read in English](context_en.md) | Version Française
 
 # Contexte : Architecture de Sécurité d'Entreprise
 
@@ -17,4 +17,5 @@ Nous n'utilisons pas TOGAF juste pour faire des schémas. Nous l'utilisons pour 
 1. **Alignement Métier :** Les exigences de sécurité sont mappées directement aux capacités métier.
 2. **Agilité :** Une Architecture de Référence de Sécurité standardisée qui permet aux métiers de déployer des outils SaaS standards en 48 heures (au lieu de 3 semaines).
 3. **Gouvernance :** Un Comité d'Architecture (ARB) qui rejette les projets qui violent l'architecture de référence.
+
 

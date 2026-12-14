@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](architecture-board-charter_en.md) | 🇫🇷 Version Française
+﻿[Read in English](architecture-board-charter_en.md) | Version Française
 
 # Charte du Comité d'Architecture (ARB)
 
@@ -25,3 +25,4 @@ L'ARB a l'autorité pour :
 2. **Revue :** L'ARB examine le SDD par rapport à la SRA.
 3. **Décision :** L'ARB émet une décision formelle (Approuvé, Conditionnel ou Rejeté).
 4. **Gestion des Exceptions :** Si un projet est rejeté mais que le métier insiste, le risque doit être formellement accepté par le CISO et documenté dans le registre des risques.
+

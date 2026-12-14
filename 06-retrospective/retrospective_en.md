@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](retrospective_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](retrospective_fr.md) | English Version
 
 # Retrospective: Lab 9
 
@@ -13,3 +13,4 @@
 ## Residual Risks
 - The ARB relies on the project teams being honest in their Solution Design Documents. If a team hides a technical detail, the ARB might miss a risk.
 - The TOGAF framework is heavy. Applying it to small, agile projects can slow them down. The "48-hour pattern" mitigates this, but governance must remain flexible.
+

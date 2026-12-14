@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](retrospective_en.md) | 🇫🇷 Version Française
+﻿[Read in English](retrospective_en.md) | Version Française
 
 # Retour d'Expérience : Lab 9
 
@@ -13,3 +13,4 @@
 ## Risques Résiduels
 - L'ARB repose sur l'honnêteté des équipes projet dans leurs Documents de Conception de Solution. Si une équipe cache un détail technique, l'ARB pourrait manquer un risque.
 - Le cadre TOGAF est lourd. L'appliquer à de petits projets agiles peut les ralentir. Le "modèle 48 heures" atténue cela, mais la gouvernance doit rester flexible.
+

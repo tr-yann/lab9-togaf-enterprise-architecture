@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](adm-phases_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](adm-phases_fr.md) | English Version
 
 # TOGAF ADM Phases: A Security Perspective
 
@@ -31,5 +31,6 @@ The TOGAF Architecture Development Method (ADM) provides a step-by-step approach
 ## Phase G & H: implementation Governance and Architecture Change Management
 - **Action:** Oversee the build and monitor for changes.
 - **Security Input:** The Architecture Review Board (ARB) conducts security compliance reviews. Any deviation from the SRA must be documented as a risk acceptance.
+
 
 

@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](security-reference-architecture_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](security-reference-architecture_fr.md) | English Version
 
 # Security Reference Architecture (SRA)
 
@@ -31,3 +31,4 @@ To solve the business frustration of slow security reviews, we define a standard
 2. IT verifies if it supports SAML for SSO.
 3. IT verifies if the vendor signs our standard Data Processing Agreement (DPA).
 4. If yes, the tool is approved automatically in 48 hours without a full architecture review.
+

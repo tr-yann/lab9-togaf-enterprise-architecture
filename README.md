@@ -1,6 +1,6 @@
 ﻿# Lab 9: TOGAF Enterprise Architecture for Cybersecurity
 
-🇬🇧 English Version (Scroll down for 🇫🇷 French Version)
+English Version (Scroll down for French Version)
 
 ## Business Problem
 A rapidly growing financial institution has accumulated a complex web of legacy systems, cloud services, and third-party SaaS applications. The security controls are fragmented, and the business is frustrated by slow security approvals. The CTO and CISO require a strategic Enterprise Architecture approach (using TOGAF ADM) to align security with business capabilities and design a Target Operating Model (TOM).
@@ -22,7 +22,7 @@ A rapidly growing financial institution has accumulated a complex web of legacy 
 ---
 
 <details>
-<summary><b>🇫🇷 Cliquez ici pour lire la version française</b></summary>
+<summary><b>Cliquez ici pour lire la version française</b></summary>
 
 <br>
 
@@ -46,6 +46,7 @@ Une institution financière en forte croissance a accumulé un réseau complexe 
 - `05-governance/` : Charte du Comité d'Architecture (ARB).
 
 </details>
+
 
 
 

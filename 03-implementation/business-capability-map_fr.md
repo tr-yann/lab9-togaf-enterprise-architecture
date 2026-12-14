@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](business-capability-map_en.md) | 🇫🇷 Version Française
+﻿[Read in English](business-capability-map_en.md) | Version Française
 
 # Cartographie des Capacités Métier & Overlay de Sécurité
 
@@ -40,4 +40,5 @@ Toutes les capacités ne nécessitent pas le même niveau de sécurité. Nous ap
 - **Données :** Sauvegarde standard.
 - **Surveillance :** Protection standard des terminaux (EDR).
 - **Architecture :** Segmentation du réseau.
+
 
