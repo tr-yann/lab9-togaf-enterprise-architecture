@@ -28,7 +28,8 @@ The TOGAF Architecture Development Method (ADM) provides a step-by-step approach
 - **Action:** Plan how to transition from the baseline to the target architecture.
 - **Security Input:** Ensure security controls are not bypassed during the migration. Define a Vulnerability Management plan for the transition period.
 
-## Phase G & H: put in placeation Governance and Architecture Change Management
+## Phase G & H: implementation Governance and Architecture Change Management
 - **Action:** Oversee the build and monitor for changes.
 - **Security Input:** The Architecture Review Board (ARB) conducts security compliance reviews. Any deviation from the SRA must be documented as a risk acceptance.
+
 
