@@ -23,12 +23,12 @@ The SRA defines the standard building blocks for security across the enterprise.
 
 ### Monitoring and Logging
 - **Centralization:** All logs (firewall, application, OS) must be forwarded to the central SIEM.
-- **Retention:** 90 days hot storage, 1 year cold storage (DORA compliance).
+- **Retention:** Apply a documented, risk-based schedule approved by Legal, Compliance and Records Management. The 90-day hot / 1-year cold example is a baseline only, not a blanket DORA retention rule; extend it where legal, regulatory, contractual or investigative requirements demand.
 
 ## 3. The "Deploy in 48 Hours" Pattern
 To solve the business frustration of slow security reviews, we define a standard SaaS procurement pattern:
 1. Business requests a standard tool (e.g., a new project management app).
 2. IT verifies if it supports SAML for SSO.
 3. IT verifies if the vendor signs our standard Data Processing Agreement (DPA).
-4. If yes, the tool is approved automatically in 48 hours without a full architecture review.
+4. If the tool is low-risk, processes only approved data classes, has acceptable transfer and subprocessor arrangements, supports SSO/MFA, meets baseline security requirements and has an approved exit plan, it may use an expedited 48-hour review. Higher-risk, critical or sensitive-data services require full architecture, privacy, security and third-party risk assessment; no automatic approval.
 
