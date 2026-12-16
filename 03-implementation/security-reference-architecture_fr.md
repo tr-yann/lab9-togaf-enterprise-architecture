@@ -23,12 +23,12 @@ La SRA définit les blocs de construction standards pour la sécurité dans tout
 
 ### Surveillance et Journalisation
 - **Centralisation :** Tous les logs (pare-feu, application, OS) doivent être transmis au SIEM central.
-- **Rétention :** 90 jours de stockage à chaud, 1 an de stockage à froid (conformité DORA).
+- **Rétention :** Appliquer une durée documentée et fondée sur le risque, approuvée par les équipes Juridique, Conformité et Gestion documentaire. L'exemple de 90 jours à chaud et 1 an à froid constitue uniquement une base de travail, pas une règle générale de conservation imposée par DORA ; prolonger la durée lorsque des exigences légales, réglementaires, contractuelles ou d'enquête le nécessitent.
 
 ## 3. Le Modèle "Déploiement en 48 Heures"
 Pour résoudre la frustration métier liée aux revues de sécurité trop lentes, nous définissons un modèle standard d'acquisition SaaS :
 1. Le métier demande un outil standard (ex: une nouvelle app de gestion de projet).
 2. L'IT vérifie si l'outil supporte le SAML pour le SSO.
 3. L'IT vérifie si le fournisseur signe notre accord de traitement des données (DPA) standard.
-4. Si oui, l'outil est approuvé automatiquement en 48 heures sans revue d'architecture complète.
+4. Si l'outil présente un faible risque, ne traite que des catégories de données autorisées, dispose de garanties acceptables concernant les transferts et sous-traitants, prend en charge SSO/MFA, respecte les exigences de sécurité de base et prévoit une stratégie de sortie approuvée, une revue accélérée de 48 heures peut être utilisée. Les services à risque élevé, critiques ou traitant des données sensibles nécessitent une évaluation complète de l'architecture, de la confidentialité, de la sécurité et des risques liés aux tiers ; aucune approbation automatique.
 
