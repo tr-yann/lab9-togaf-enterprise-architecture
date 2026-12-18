@@ -1,21 +1,19 @@
-﻿[Read in English](context_en.md) | Version Française
+[Read in English](context_en.md) | Version Française
 
-# Contexte : Architecture de Sécurité d'Entreprise
+# Contexte : Architecture de sécurité d'entreprise
 
-## Le Problème Métier
-L'entreprise est actuellement organisée en silos. Lorsque le service RH souhaite déployer un nouvel outil SaaS, il contourne l'équipe de sécurité car le processus de revue de sécurité prend 3 semaines. Cela conduit au Shadow IT et à des risques inconnus. 
+## Problématique métier
+Une entité financière réglementée fictive est organisée en silos métier. Lorsqu'un service souhaite déployer un nouvel outil SaaS, il peut contourner l'équipe sécurité parce que le processus de revue prend trois semaines. Cette situation crée du shadow IT, une responsabilité fragmentée et des risques liés aux prestataires tiers insuffisamment maîtrisés.
 
-## Le But de TOGAF dans ce Contexte
-Nous n'utilisons pas TOGAF juste pour faire des schémas. Nous l'utilisons pour créer un **processus reproductible et aligné sur le métier** pour la sécurité. Nous devons prouver que l'architecture de sécurité n'est pas un bloqueur, mais un helpur des capacités métier.
+## Objectif de TOGAF dans ce contexte
+TOGAF sert à établir un processus d'architecture reproductible et aligné sur les métiers, et non simplement à produire des schémas. L'objectif est de montrer comment l'architecture de sécurité peut soutenir les capacités métier tout en maintenant des contrôles de risque proportionnés.
 
-## Contraintes Réglementaires et de Conformité
-- **DORA Article 5** : La gestion du risque TIC doit être intégrée au cadre global de gestion des risques de l'entreprise.
-- **ISO 27001 Clause 4.1** : Compréhension de l'organisation et de son contexte.
-- **NIS2** : La gouvernance doit être au niveau exécutif, pas seulement IT.
+## Contexte réglementaire et conformité
+- **DORA, article 5 :** la gouvernance et l'organisation de la gestion des risques TIC doivent être intégrées aux dispositifs globaux de gouvernance de l'entité financière.
+- **NIS2 :** les obligations de gouvernance exécutive et de gestion des risques peuvent également être pertinentes lorsque l'entité et son activité relèvent des dispositions nationales transposant NIS2. Appliquer DORA en tant qu'acte sectoriel spécifique pour les exigences qui se recoupent.
+- **ISO/IEC 27001:2022, clause 4.1 :** compréhension de l'organisme et de son contexte.
 
-## Critères de Succès
-1. **Alignement Métier :** Les exigences de sécurité sont mappées directement aux capacités métier.
-2. **Agilité :** Une Architecture de Référence de Sécurité standardisée qui permet aux métiers de déployer des outils SaaS standards en 48 heures (au lieu de 3 semaines).
-3. **Gouvernance :** Un Comité d'Architecture (ARB) qui rejette les projets qui violent l'architecture de référence.
-
-
+## Critères de réussite
+1. **Alignement métier :** les exigences de sécurité sont associées aux capacités métier et aux décisions d'architecture.
+2. **Agilité :** une architecture de référence de sécurité et un processus de revue adapté au niveau de risque réduisent les délais évitables ; l'objectif de 48 heures est un engagement de service à mesurer, et non un résultat garanti pour chaque service SaaS.
+3. **Gouvernance :** un comité d'architecture (ARB) examine les écarts significatifs, désigne des responsables et fait remonter l'acceptation des risques au propriétaire métier habilité.
