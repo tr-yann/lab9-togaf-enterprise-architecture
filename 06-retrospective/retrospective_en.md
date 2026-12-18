@@ -14,3 +14,6 @@
 - The ARB relies on the project teams being honest in their Solution Design Documents. If a team hides a technical detail, the ARB might miss a risk.
 - The TOGAF framework is heavy. Applying it to small, agile projects can slow them down. The "48-hour pattern" mitigates this, but governance must remain flexible.
 
+## Evidence and interpretation note
+
+The 48-hour review is an expedited service objective for eligible low-risk requests, not proof that every SaaS service can be safely approved within that period. Approval remains conditional on scope, evidence, data classification, transfer and supplier assessment, and an authorised risk decision.
