@@ -14,3 +14,6 @@
 - L'ARB repose sur l'honnêteté des équipes projet dans leurs Documents de Conception de Solution. Si une équipe cache un détail technique, l'ARB pourrait manquer un risque.
 - Le cadre TOGAF est lourd. L'appliquer à de petits projets agiles peut les ralentir. Le "modèle 48 heures" atténue cela, mais la gouvernance doit rester flexible.
 
+## Note sur les preuves et l'interprétation
+
+La revue en 48 heures est un objectif de service accéléré pour les demandes à faible risque éligibles ; elle ne prouve pas que tout service SaaS peut être approuvé en sécurité dans ce délai. L'approbation reste conditionnée au périmètre, aux preuves, à la classification des données, à l'évaluation des transferts et du fournisseur, ainsi qu'à une décision de risque prise par une personne habilitée.
