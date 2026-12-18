@@ -1,5 +1,9 @@
 ﻿# Lab 9: TOGAF Enterprise Architecture for Cybersecurity
 
+[English](#english-version) | [Français](#french-version)
+
+<a id="english-version"></a>
+
 English Version (Scroll down for French Version)
 
 ## Business Problem
@@ -26,6 +30,7 @@ A rapidly growing financial institution has accumulated a complex web of legacy 
 
 <br>
 
+<a id="french-version"></a>
 # Lab 9 : Architecture d'Entreprise TOGAF pour la Cybersécurité
 
 ## Le Problème Métier
