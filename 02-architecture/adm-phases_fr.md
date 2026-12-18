@@ -1,35 +1,33 @@
-﻿[Read in English](adm-phases_en.md) | Version Française
+[Read in English](adm-phases_en.md) | Version Française
 
-# Phases de TOGAF ADM : Une Perspective de Sécurité
+# Phases de TOGAF ADM : une perspective de sécurité
 
-La méthode de développement d'architecture (ADM) de TOGAF fournit une approche étape par étape de l'architecture d'entreprise. Voici comment la sécurité est intégrée dans chaque phase.
+La méthode de développement d'architecture (ADM) de TOGAF fournit une approche structurée de l'architecture d'entreprise. Voici comment la sécurité peut être intégrée à chaque phase.
 
-## Phase Préliminaire : Cadres de Sécurité
-- **Action :** Définir les cadres de sécurité à utiliser (ISO 27001, NIST CSF 2.0).
-- **Artefact :** Principes d'Architecture de Sécurité (ex: "Zero Trust", "Privacy by Design").
+## Phase préliminaire : cadres de sécurité
+- **Action :** définir les cadres de sécurité à utiliser (ISO 27001, NIST CSF 2.0).
+- **Livrable :** principes d'architecture de sécurité (par exemple, Zero Trust et Privacy by Design).
 
-## Phase A : Vision de l'Architecture
-- **Action :** Le CISO et l'Architecte d'Entreprise définissent les objectifs de sécurité de haut niveau pour l'initiative.
-- **Apport Sécurité :** Quel est l'appétit pour le risque de ce projet ? Traitons-nous des données personnelles (PII) ou des données financières critiques ?
+## Phase A : vision de l'architecture
+- **Action :** le RSSI et l'architecte d'entreprise définissent les objectifs de sécurité de haut niveau de l'initiative.
+- **Contribution sécurité :** quel est l'appétit pour le risque du projet ? Traite-t-il des données personnelles ou des données financières critiques ?
 
-## Phase B : Architecture Métier
-- **Action :** Cartographier les capacités métier.
-- **Apport Sécurité :** Identifier quelles fonctions métier nécessitent le plus haut niveau de protection (ex: le traitement des paiements nécessite une sécurité plus élevée que le menu de la cantine).
+## Phase B : architecture métier
+- **Action :** cartographier les capacités métier.
+- **Contribution sécurité :** identifier les fonctions métier qui nécessitent le niveau de protection le plus élevé (par exemple, le traitement des paiements exige une protection supérieure à celle du menu de la cantine).
 
-## Phase C : Architecture des Systèmes d'Information (Données & Applications)
-- **Action :** Concevoir les couches de données et d'applications.
-- **Apport Sécurité :** Classification des données (Publique, Interne, Confidentielle, Restreinte). Exigences de sécurité des applications (SAST/DAST, sécurité des API).
+## Phase C : architecture des systèmes d'information (données et applications)
+- **Action :** concevoir les couches de données et d'applications.
+- **Contribution sécurité :** classifier les données (publiques, internes, confidentielles, restreintes) et définir les exigences de sécurité applicative (SAST/DAST, sécurité des API).
 
-## Phase D : Architecture Technologique
-- **Action :** Concevoir l'infrastructure (Cloud, Réseau).
-- **Apport Sécurité :** Définir l'Architecture de Référence de Sécurité (SRA). Comment sont déployés les pare-feux, l'IAM et le chiffrement ? Quels sont les garde-fous du cloud ?
+## Phase D : architecture technologique
+- **Action :** concevoir l'infrastructure (cloud, réseau).
+- **Contribution sécurité :** définir l'architecture de référence de sécurité (SRA). Comment les pare-feux, l'IAM et le chiffrement sont-ils déployés ? Quels garde-fous cloud sont nécessaires ?
 
-## Phase E & F : Opportunités, Solutions et Planification de la Migration
-- **Action :** Planifier la transition de l'architecture de base vers l'architecture cible.
-- **Apport Sécurité :** S'assurer que les contrôles de sécurité ne sont pas contournés pendant la migration. Définir un plan de Gestion des Vulnérabilités pour la période de transition.
+## Phases E et F : opportunités, solutions et planification de la migration
+- **Action :** planifier la transition de l'architecture de référence vers l'architecture cible.
+- **Contribution sécurité :** veiller à ce que les contrôles de sécurité ne soient pas contournés pendant la migration et définir un plan de gestion des vulnérabilités pour la période de transition.
 
-## Phase G & H : Gouvernance de la Mise en Œuvre et Gestion des Changements d'Architecture
-- **Action :** Superviser la construction et surveiller les changements.
-- **Apport Sécurité :** Le Comité d'Architecture (ARB) mène des revues de conformité de sécurité. Tout écart par rapport à la SRA doit être documenté comme une acceptation de risque.
-
-
+## Phases G et H : gouvernance de la mise en œuvre et gestion des changements d'architecture
+- **Action :** superviser la réalisation et surveiller les changements.
+- **Contribution sécurité :** le comité d'architecture (ARB) mène les revues de conformité de sécurité. Tout écart par rapport à la SRA doit être documenté, assorti d'un responsable et traité selon le processus d'acceptation des risques.
