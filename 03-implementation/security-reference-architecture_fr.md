@@ -8,7 +8,7 @@ La SRA définit les blocs de construction standards pour la sécurité dans tout
 ## 2. Blocs de Construction Fondamentaux
 
 ### Gestion des Identités et des Accès (IAM)
-- **Standard :** Tous les employés doivent utiliser l'authentification unique (SSO) via Azure AD.
+- **Standard :** Tous les employés doivent utiliser l'authentification unique (SSO) via Microsoft Entra ID.
 - **Contrôle d'Accès :** Le contrôle d'accès basé sur les rôles (RBAC) est obligatoire.
 - **Accès Privilégié :** Les comptes Domain Admin sont strictement interdits pour un usage quotidien. Tout accès admin doit passer par un coffre-fort PAM (Privileged Access Management).
 
