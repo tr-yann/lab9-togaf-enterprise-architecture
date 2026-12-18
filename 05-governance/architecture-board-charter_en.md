@@ -26,3 +26,6 @@ The ARB has the authority to:
 3. **Decision:** The ARB issues a formal decision (Approved, Conditional, or Rejected).
 4. **Exception Handling:** If a project is rejected but the business insists, the risk must be formally accepted by the CISO and documented in the risk register.
 
+## Interpretation and tailoring note
+
+The ARB makes architecture decisions within its approved mandate; it does not automatically accept business risk on behalf of the organisation. The accountable business or service owner owns the residual business risk. Risk acceptance must follow the organisation's delegated authority matrix, with CISO, Legal, DPO, Compliance or executive approval where required. Record conditions, expiry, compensating controls and review date.
