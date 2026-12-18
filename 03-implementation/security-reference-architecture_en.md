@@ -8,7 +8,7 @@ The SRA defines the standard building blocks for security across the enterprise.
 ## 2. Core Building Blocks
 
 ### Identity and Access Management (IAM)
-- **Standard:** All employees must use Single Sign-On (SSO) via Azure AD.
+- **Standard:** All employees must use Single Sign-On (SSO) via Microsoft Entra ID.
 - **Access Control:** Role-Based Access Control (RBAC) is mandatory. 
 - **Privileged Access:** Domain Admin accounts are strictly prohibited for daily use. All admin access must go through a PAM (Privileged Access Management) vault.
 
