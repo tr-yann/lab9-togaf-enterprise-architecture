@@ -41,4 +41,6 @@ Toutes les capacités ne nécessitent pas le même niveau de sécurité. Nous ap
 - **Surveillance :** Protection standard des terminaux (EDR).
 - **Architecture :** Segmentation du réseau.
 
+## Note d'interprétation et d'adaptation
 
+Les niveaux CIA et les catégories sont illustratifs ; ils ne constituent pas des propriétés intrinsèques d'un département ou d'un processus. Évaluer chaque capacité au regard de l'analyse d'impact métier, de la classification des données, des obligations juridiques, des dépendances, des objectifs de reprise et du contexte de menace. Les données RH et Finance peuvent exiger une confidentialité et une intégrité élevées même lorsque les besoins de disponibilité sont modérés. Des contrôles tels que SOC 24/7, TLS 1.3, AES-256 et ZTNA sont des options d'architecture à valider selon l'architecture réelle, le support fournisseur et le risque ; ils ne constituent pas des exigences universelles de conformité.
