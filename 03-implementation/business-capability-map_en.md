@@ -41,4 +41,6 @@ Not all capabilities require the same level of security. We apply the "CIA Triad
 - **Monitoring:** Standard endpoint protection (EDR).
 - **Architecture:** Network segmentation.
 
+## Interpretation and tailoring note
 
+The CIA ratings and tiers are illustrative, not inherent properties of a department or process. Assess each capability using business impact analysis, data classification, legal obligations, dependencies, recovery objectives and threat context. HR and Finance data may require high confidentiality and integrity even where availability requirements are moderate. Controls such as 24/7 SOC, TLS 1.3, AES-256 and ZTNA are design options to validate against the actual architecture, supplier support and risk; they are not universal compliance requirements.
