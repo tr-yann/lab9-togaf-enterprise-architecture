@@ -26,3 +26,6 @@ L'ARB a l'autorité pour :
 3. **Décision :** L'ARB émet une décision formelle (Approuvé, Conditionnel ou Rejeté).
 4. **Gestion des Exceptions :** Si un projet est rejeté mais que le métier insiste, le risque doit être formellement accepté par le CISO et documenté dans le registre des risques.
 
+## Note d'interprétation et d'adaptation
+
+L'ARB prend des décisions d'architecture dans les limites de son mandat approuvé ; il n'accepte pas automatiquement le risque métier au nom de l'organisation. Le responsable métier ou de service demeure redevable du risque résiduel. L'acceptation du risque doit respecter la matrice de délégation de l'organisation, avec approbation du RSSI, du Juridique, du DPO, de la Conformité ou de la direction générale lorsque nécessaire. Consigner les conditions, l'expiration, les mesures compensatoires et la date de revue.
