@@ -24,7 +24,7 @@ L'ARB a l'autorité pour :
 1. **Soumission :** L'équipe projet soumet un Document de Conception de Solution (SDD) deux jours avant la réunion.
 2. **Revue :** L'ARB examine le SDD par rapport à la SRA.
 3. **Décision :** L'ARB émet une décision formelle (Approuvé, Conditionnel ou Rejeté).
-4. **Gestion des Exceptions :** Si un projet est rejeté mais que le métier insiste, le risque doit être formellement accepté par le CISO et documenté dans le registre des risques.
+4. **Gestion des exceptions :** Si un projet est rejeté mais que le métier sollicite une dérogation, le risque métier résiduel doit être accepté par le responsable métier ou de service, ou par le propriétaire du risque formellement délégataire, puis consigné dans le registre des risques. Le RSSI conseille sur l'exposition de sécurité et ne peut accepter ce risque que si cette autorité lui a été explicitement déléguée.
 
 ## Note d'interprétation et d'adaptation
 
