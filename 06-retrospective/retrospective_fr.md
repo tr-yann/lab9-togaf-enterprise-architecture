@@ -4,7 +4,7 @@
 
 ## Ce qui a bien fonctionné
 - **Alignement Métier :** La Cartographie des Capacités Métier a fait passer la conversation de "nous avons besoin d'un pare-feu" à "comment protégeons-nous la capacité de Traitement des Paiements". C'est exactement comme cela qu'un CTO veut penser.
-- **Focus sur l'Agilité :** Le modèle "Déploiement en 48 Heures" prouve que l'architecture de sécurité ne doit pas être un goulot d'étranglement. En définissant des modèles standards pré-approuvés, le métier peut avancer rapidement et en toute sécurité.
+- **Agilité :** La « revue en 48 heures » est un objectif de service accéléré pour les demandes à faible risque éligibles ; elle ne prouve pas que tout service peut être approuvé en sécurité dans ce délai. L'approbation reste conditionnée au périmètre, aux preuves, à la classification des données, à l'évaluation du fournisseur et des transferts, ainsi qu'à une décision de risque prise par une personne habilitée.
 
 ## Ce que je ferais différemment
 - **Adhésion des Parties Prenantes :** En réalité, le déploiement d'un modèle Hub and Spoke nécessite un capital politique important. J'aurais ajouté une section sur la "Gestion du Changement" pour aborder comment convaincre les succursales locales d'abandonner leurs équipes IT fantômes.
