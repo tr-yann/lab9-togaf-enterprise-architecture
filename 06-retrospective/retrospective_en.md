@@ -4,7 +4,7 @@
 
 ## What Worked Well
 - **Business Alignment:** The Business Capability Map shifted the conversation from "we need a firewall" to "how do we protect the Payment Processing capability." This is exactly how a CTO wants to think.
-- **Agility Focus:** The "Deploy in 48 Hours" pattern proves that security architecture doesn't have to be a bottleneck. By defining standard, pre-approved patterns, the business can move fast safely.
+- **Agility focus:** The "48-hour review" is an expedited service objective for eligible low-risk requests, not evidence that every service can be safely approved within that period. Approval remains conditional on scope, evidence, data classification, supplier and transfer assessment, and an authorised risk decision.
 
 ## What I Would Do Differently
 - **Stakeholder Buy-in:** In reality, deploying a Hub and Spoke model takes significant political capital. I would have added a section on "Change Management" to address how to convince the local branches to give up their shadow IT teams.
