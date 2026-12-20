@@ -24,7 +24,7 @@ The ARB has the authority to:
 1. **Submission:** The project team submits a Solution Design Document (SDD) two days before the meeting.
 2. **Review:** The ARB reviews the SDD against the SRA.
 3. **Decision:** The ARB issues a formal decision (Approved, Conditional, or Rejected).
-4. **Exception Handling:** If a project is rejected but the business insists, the risk must be formally accepted by the CISO and documented in the risk register.
+4. **Exception Handling:** If a project is rejected but the business seeks an exception, the residual business risk must be accepted by the accountable business or service owner, or by the formally delegated risk owner, and recorded in the risk register. The CISO advises on security exposure and may accept that risk only where the organisation has explicitly delegated that authority.
 
 ## Interpretation and tailoring note
 
