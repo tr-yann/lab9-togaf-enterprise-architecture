@@ -60,3 +60,10 @@ Une institution financière en forte croissance a accumulé un réseau complexe 
 ## Governance and assurance work product / Livrable de gouvernance et d'assurance
 
 - [architecture investment governance (EN/FR)](05-governance/architecture-investment-governance_en_fr.md)
+
+
+## Scenario status / Statut du scénario
+
+This is an illustrative enterprise-architecture case study. The institution, stakeholders, operating model and service objectives are hypothetical; they are not evidence of an actual client engagement or implemented target architecture.
+
+Il s’agit d’une étude de cas illustrative d’architecture d’entreprise. L’institution, les parties prenantes, le modèle opérationnel et les objectifs de service sont hypothétiques ; ils ne constituent pas la preuve d’une mission client réelle ni d’une architecture cible mise en œuvre.
