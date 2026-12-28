@@ -1,4 +1,4 @@
-# Lab 9 — Dual-door pathway application / Application aux parcours des deux portes
+# Lab 9 - Dual-door pathway application / Application aux parcours des deux portes
 
 **Identity / Identité:** Door A and Door B co-primary. / Portes A et B co-principales.
 
@@ -14,7 +14,7 @@ Architecture d'entreprise et métier, cartographies de capacités, modèles opé
 |---|---|---|
 | Employment / Emploi | **Primary** | Enterprise architect, business architect, DSI/CIO strategy, transformation director and architecture-governance leadership case. Demonstrate capability mapping, baseline/target architecture, transition roadmap, investment governance and decision rights. |
 | Consulting / Conseil et entrepreneuriat | **Primary** | Architecture and operating-model assessment, capability mapping, security reference architecture review, investment portfolio prioritisation and transition-roadmap advisory. Scope and client assumptions must be explicit. |
-| Doctoral research / Recherche doctorale | **Primary** | Non-AI research direction: enterprise architecture as a mechanism for strategic alignment, organisational transformation and capability investment governance. Candidate question: how do architecture governance mechanisms influence the prioritisation and realisation of strategic capabilities? Research design and empirical access remain to be developed. |
+| Doctoral research / Recherche doctorale | **Primary** | Non-automated decision systems research direction: enterprise architecture as a mechanism for strategic alignment, organisational transformation and capability investment governance. Candidate question: how do architecture governance mechanisms influence the prioritisation and realisation of strategic capabilities? Research design and empirical access remain to be developed. |
 | Institutional and international / Institutionnel et international | **Primary** | Multi-stakeholder enterprise architecture, public/institutional capability models, cross-border operating models, interoperability and governance adaptation. |
 | Enterprise development / Développement d'entreprise | **Primary** | Capability investment selection, transformation sequencing, operating-model design, resource allocation and strategic value-driver mapping. |
 
