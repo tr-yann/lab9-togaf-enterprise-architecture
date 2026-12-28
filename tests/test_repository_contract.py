@@ -6,12 +6,12 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def test_bilingual_context_and_retrospective_deliverables_are_present():
     required = (
-        "01-context/context_en.md",
-        "01-context/context_fr.md",
-        "06-retrospective/measurable-results_en.md",
-        "06-retrospective/measurable-results_fr.md",
-        "06-retrospective/retrospective_en.md",
-        "06-retrospective/retrospective_fr.md",
+        "01-context/context.en.md",
+        "01-context/context.fr.md",
+        "06-retrospective/measurable-results.en.md",
+        "06-retrospective/measurable-results.fr.md",
+        "06-retrospective/retrospective.en.md",
+        "06-retrospective/retrospective.fr.md",
     )
     for relative_path in required:
         path = ROOT / relative_path

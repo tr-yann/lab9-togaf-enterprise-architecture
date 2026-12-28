@@ -1,4 +1,4 @@
-﻿# Lab 9: TOGAF Enterprise Architecture for Cybersecurity
+# Lab 9: TOGAF Enterprise Architecture for Cybersecurity
 
 [English](#english-version) | [Français](#french-version)
 
@@ -54,18 +54,18 @@ Une institution financière en forte croissance a accumulé un réseau complexe 
 
 ## Advanced threat and resilience assurance / Assurance des menaces et de la résilience
 
-- [Advanced threat and resilience assurance (EN/FR)](docs/ADVANCED_THREAT_AND_RESILIENCE_ASSURANCE_EN_FR.md)
+- [Advanced threat and resilience assurance (EN/FR)](docs/ADVANCED_THREAT_AND_RESILIENCE_ASSURANCE.en-fr.md)
 
 
 ## Capability investment portfolio decision model / Modèle de décision du portefeuille de capacités
 
-- [Capability investment methodology (EN/FR)](05-governance/capability-investment-decision-model_en_fr.md)
+- [Capability investment methodology (EN/FR)](05-governance/capability-investment-decision-model.en-fr.md)
 - [Deterministic portfolio optimiser](03-implementation/capability_portfolio.py)
 - [Automated optimisation and governance tests](tests/test_capability_portfolio.py)
 
 ## Governance and assurance work product / Livrable de gouvernance et d'assurance
 
-- [architecture investment governance (EN/FR)](05-governance/architecture-investment-governance_en_fr.md)
+- [architecture investment governance (EN/FR)](05-governance/architecture-investment-governance.en-fr.md)
 
 
 ## Scenario status / Statut du scénario

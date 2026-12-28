@@ -1,4 +1,4 @@
-﻿[Lire en Français](target-operating-model_fr.md) | English Version
+[Lire en Français](target-operating-model.fr.md) | English Version
 
 # Target Operating Model (TOM) for Security
 

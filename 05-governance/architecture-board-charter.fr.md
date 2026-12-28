@@ -1,4 +1,4 @@
-﻿[Read in English](architecture-board-charter_en.md) | Version Française
+[Read in English](architecture-board-charter.en.md) | Version Française
 
 # Charte du Comité d'Architecture (ARB)
 

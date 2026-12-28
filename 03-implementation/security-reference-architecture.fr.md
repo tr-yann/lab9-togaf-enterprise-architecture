@@ -1,4 +1,4 @@
-﻿[Read in English](security-reference-architecture_en.md) | Version Française
+[Read in English](security-reference-architecture.en.md) | Version Française
 
 # Architecture de Référence de Sécurité (SRA)
 
